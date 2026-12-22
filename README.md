@@ -1,18 +1,35 @@
-# 💫 About Me:
-🔭 Currently scaling the IIUC Cover Page Generator and building high-performance web applications with the MERN stack.<br>👯 Open to collaborating on open-source React/Next.js projects and crafting innovative UI/UX design systems for student-led communities.<br>🤝 Seeking guidance and collaboration on advanced backend optimization and deep integration with Next.js 14+ Server Actions.<br>🌱 Actively mastering TypeScript and refining spoken English to engage effectively in the global tech ecosystem.<br>💬 Ask me about React, Next.js, Tailwind CSS, UI/UX design, or managing creative tech initiatives for university computer clubs.<br>⚡ Fun fact: I bridge the gap between “code that works” and “design that feels good”—a rare combination for a CSE student!
+<img src="assets/hero.svg" width="100%" alt="Ali Azgor. UI/UX designer and MERN developer. CSE student at IIUC, Chittagong.">
 
+I design the screens and write the code behind them. Right now I'm scaling the **IIUC Cover Page Generator**, getting fluent in TypeScript, and looking for guidance on backend optimization and Next.js Server Actions.
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/flaxibleart) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/ali.azgor.92317/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/aliazgor_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ali-azgor/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ali.azgor.0810@gmail.com) 
+I'm open to open-source React and Next.js projects, and to design systems for student-led communities.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aliazgorlab&theme=react&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aliazgorlab&theme=react&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aliazgorlab&theme=react&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p>
+<a href="mailto:ali.azgor.0810@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email me"></a>
+<a href="https://www.linkedin.com/in/ali-azgor/"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>
+<a href="https://www.behance.net/flaxibleart"><img src="assets/link-behance.svg" height="38" alt="Behance"></a>
+<a href="https://www.instagram.com/aliazgor_"><img src="assets/link-instagram.svg" height="38" alt="Instagram"></a>
+<a href="https://www.facebook.com/ali.azgor.92317/"><img src="assets/link-facebook.svg" height="38" alt="Facebook"></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=aliazgorlab&icon=0&color=0)](https://visitcount.itsvg.in)
+## Things I've built
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="https://iiuccoverpage.vercel.app"><img src="assets/cover-page.svg" width="100%" alt="IIUC Cover Page: fill in a form, get a print-ready A4 cover for any IIUC course."></a>
+
+Assignment, lab report, lab index and group project covers, with teacher and course auto-suggest and PDF or JPG export. React, Node.js, MongoDB.<br>
+**[Open the site](https://iiuccoverpage.vercel.app)** or **[read the code](https://github.com/aliazgorLab/iiuc-cover-page)**
+
+<p>
+<a href="https://ctgboardrank.vercel.app"><img src="assets/board-rank.svg" width="50%" alt="CTG Board Rank: find your SSC merit rank in the Chittagong Board."></a><a href="https://github.com/aliazgorLab/zccmanagement"><img src="assets/zcc-management.svg" width="50%" alt="ZCC Management: admissions, fees and receipts for a chemistry coaching centre."></a>
+</p>
+
+**CTG Board Rank** works out a student's rank from GPA, total marks and core subject marks. React, TypeScript, Express. **[Site](https://ctgboardrank.vercel.app)**, **[code](https://github.com/aliazgorLab/ctgboardrank)**<br>
+**ZCC Management** tracks payments, prints PDF receipts and confirms them by SMS. Next.js, MongoDB. **[Code](https://github.com/aliazgorLab/zccmanagement)**
+
+<a href="https://github.com/aliazgorLab/ProtocolZero"><img src="assets/protocol-zero.svg" width="100%" alt="Protocol Zero, in progress: report an incident, neighbours confirm it, responders move."></a>
+
+Community incident reporting on a live map, with SOS mode and role-based access. React, Leaflet, Socket.io. **[Read the code](https://github.com/aliazgorLab/ProtocolZero)**
+
+## Tools
+
+<img src="assets/toolbox.svg" width="100%" alt="I design with Figma, Framer, Adobe XD, Photoshop, After Effects, Premiere Pro and Canva. I build with React, Next.js, Node.js, Express, MongoDB, MySQL, Firebase, Tailwind CSS, Python, C++ and C. I'm learning TypeScript.">
