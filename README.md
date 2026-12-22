@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Ali Azgor. UI/UX designer and MERN developer. CSE student at IIUC, Chittagong.">
+<img src="assets/hero.svg" width="100%" alt="Ali Azgor. UI/UX designer and full stack developer. CSE student at IIUC, Chittagong.">
 
 I design the screens and write the code behind them. Right now I'm scaling the **IIUC Cover Page Generator**, getting fluent in TypeScript, and looking for guidance on backend optimization and Next.js Server Actions.
 
